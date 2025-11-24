@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Master Test Suite">
+    <listeners>
+        <listener class-name="utilities.ExtentReportUtility"></listener>
+    </listeners>
+    <test name="Sample Framework Test">
+        <classes>
+            <class name="tests.ValidLogin"></class>
+            <class name="tests.VerifyProductsList"></class>
+            <class name="tests.SortingOptions"></class>
+            <class name="tests.MenuBarTest"></class>
+        </classes>
+    </test>
+</suite>

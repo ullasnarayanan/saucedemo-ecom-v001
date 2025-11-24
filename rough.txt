@@ -1,0 +1,9 @@
+Image: //*[@class='inventory_item']//img
+
+Product Title: //*[@class='inventory_item']//*[@class='inventory_item_description']//div/a
+
+Description: //*[@class='inventory_item']//div[@class='inventory_item_desc']
+
+Price: //*[@class='inventory_item']//*[@class='inventory_item_price']
+
+Add Item Btn: //*[@class='inventory_item']//*[@class='inventory_item_description']//button
